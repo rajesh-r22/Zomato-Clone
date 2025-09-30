@@ -1,0 +1,171 @@
+ /* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Body */
+body {
+  color: #333;
+  background: #fff;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  background: #b30000; /* red theme */
+  position: sticky;
+  top: 0px;
+  z-index: 100;
+}
+
+.logo img {
+  height: 40px;
+}
+
+header ul {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+header ul li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+header ul li a:hover {
+  color: #ffcccc;
+}
+header a:hover{
+  border: px solid beige;
+}
+
+/* Main Section with Background */
+main {
+  background: url("https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8Zm9vZHxlbnwwfHwwfHx8MA%3D%3Dhttps://images.unsplash.com/photo-1752095809096-f09d22c466c5?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTh8fGZvb2QlMjB3aGl0ZSUyMHRoZW13fGVufDB8fDB8fHww") no-repeat center center/cover;
+  position: relative;
+  padding: 60px 20px;
+}
+ 
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero img {
+  width: 160px;
+  margin-bottom: 20px;
+  animation: float 3s ease-in-out infinite;
+}
+
+.hero p {
+  font-size: 26px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #fafafd;
+}
+
+.hero input {
+  background-color: #d0cbcb;
+  padding: 12px 20px;
+  width: 400px;
+  max-width: 90%;
+  border: none;
+  border-radius: 25px;
+  outline: none;
+  font-size: 16px;
+  box-shadow: 0px 4px 10px rgba(255, 0, 0, 0.4);
+  transition: 0.3s;
+}
+
+.hero input:focus {
+  transform: scale(1.05);
+  box-shadow: 0px 4px 20px rgba(255, 0, 0, 0.6);
+}
+
+/* Info Section */
+.info {
+  margin-top: 50px;
+  text-align: center;
+}
+
+.info h2 {
+  font-size: 28px;
+  font-weight: 200;
+  color: #b30000;
+  margin-bottom: 15px;
+}
+
+.info p {
+  max-width: 700px;
+  margin: 0 auto 30px;
+  line-height: 1.6;
+  color: #fffcfc;
+}
+
+/* Cards */
+.cards {
+  display: flex;
+   
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  width: 250px;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card img {
+  width: 70px;
+  margin-bottom: 15px;
+  
+}
+
+.card h3 {
+  color: #b30000;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-family:Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  color: #555;
+}
+
+/* Floating animation for hero logo */
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-12px); }
+  100% { transform: translateY(0px); }
+}
+
+/* Footer */
+footer {
+  background: #b30000;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+  font-weight: bold;
+  color: #fff;
+}
